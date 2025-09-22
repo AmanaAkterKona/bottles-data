@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "size": "500ml",
+    "price": 20,
+    "material": "Plastic",
+    "weight": "15g",
+    "usableFor": "1 time (disposable)",
+    "drinkType": "Cold drinks only",
+    "image": "https://example.com/images/aquafina.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "size": "1L",
+    "price": 35,
+    "material": "Plastic",
+    "weight": "25g",
+    "usableFor": "1 time (disposable)",
+    "drinkType": "Cold drinks only",
+    "image": "https://example.com/images/kinley.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Fiji",
+    "size": "1.5L",
+    "price": 120,
+    "material": "Plastic",
+    "weight": "35g",
+    "usableFor": "1 time (disposable)",
+    "drinkType": "Cold drinks only",
+    "image": "https://example.com/images/fiji.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Hydro Flask",
+    "size": "750ml",
+    "price": 2500,
+    "material": "Stainless Steel",
+    "weight": "350g",
+    "usableFor": "5+ years",
+    "drinkType": "Hot & Cold drinks",
+    "image": "https://example.com/images/hydroflask.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Borosil Glass Bottle",
+    "size": "600ml",
+    "price": 450,
+    "material": "Glass",
+    "weight": "280g",
+    "usableFor": "2–3 years",
+    "drinkType": "Hot & Cold drinks",
+    "image": "https://example.com/images/borosil.jpg"
+  }
+]
